@@ -1,0 +1,25 @@
+route_id,agency_id,route_short_name,route_long_name,route_type
+AMC_1873,AMTS,123sh,Sitarambapa Chowk (Gopal Chowk) to Lal Darwaja (DOWN),3
+AMC_1874,AMTS,123sh,Lal Darwaja to Sitarambapa Chowk (Gopal Chowk) (UP),3
+AMC_1878,AMTS,123sh,Sitarambapa Chowk (Gopal Chowk) to Sarangpur (DOWN),3
+AMC_2003,AMTS,137sh,Ramdev Masala to Bapunagar (DOWN),3
+AMC_2004,AMTS,137sh,Bapunagar to Ramdev Masala (UP),3
+AMC_2189,AMTS,151/4,Hatkeshwar Depo to Gujarat University (DOWN),3
+AMC_2190,AMTS,151/4,Gujarat University to Hatkeshwar Depo (UP),3
+AMC_2682,AMTS,65/1,Mangalmurti Apartment to Lal Darwaja (DOWN),3
+AMC_2683,AMTS,65/1,Lal Darwaja to Mangalmurti Apartment (UP),3
+AMC_4564,AMTS,Metro11,Appolo Hospital to Narendra Modi Stadium (DOWN),3
+AMC_4565,AMTS,Metro11,Narendra Modi Stadium to Appolo Hospital (UP),3
+AMC_4785,AMTS,Metro9,Vastral Gam(Metro Station) to Vastral Gam(Metro Station) (UP),3
+AMC_4905,AMTS,151/4,Raipur Darwaja to Hatkeshwar Depo (UP),3
+AMC_4906,AMTS,151/4,Hatkeshwar Depo to Lal Darwaja (DOWN),3
+AMC_4908,AMTS,151/4,Lal Darwaja to Gujarat University (DOWN),3
+AMC_5268,AMTS,123sh,Lal Darwaja to Krushnanagar (UP),3
+AMC_5269,AMTS,123sh,Krushnanagar to Lal Darwaja (DOWN),3
+AMC_5373,AMTS,123sh,Sarangpur to Krushnanagar (UP),3
+AMC_5471,AMTS,137sh,Bapunagar to Vadaj (UP),3
+AMC_5472,AMTS,137sh,Vadaj to Bapunagar (DOWN),3
+AMC_2976,AJL,15S-PR,Pragatinagar to R.T.O. Circle,3
+AMC_3031,AJL,7U-ZS,DCIS Circle to Sarkari Litho Press Cabin (UP),3
+AMC_3036,AJL,8E-BJ,Bhadaj Circle to Jaimangal,3
+AMC_5215,AJL,8S-ON,Odhav Talav to Naroda Gam,3
